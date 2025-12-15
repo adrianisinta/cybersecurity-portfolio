@@ -2,7 +2,7 @@
 
 ## About Me
 
-Hello! My name is **Adrian Isinta**, and I am a cybersecurity student with a strong interest in hands-on technical problem solving. I became interested in cybersecurity through Capture The Flag (CTF) competitions, where I enjoyed breaking down real-world security problems and learning how attackers exploit weaknesses in systems. These challenges helped me better understand how defensive security practices are informed by offensive techniques.
+Hello! My name is **Adrian Isinta**, and I am a cybersecurity student with a strong interest in hands-on technical problem solving. I became interested in cybersecurity first through Network Security and Offensive Security topics then I got into Capture The Flag (CTF) competitions, where I enjoyed breaking down real-world security problems and learning how attackers exploit weaknesses in systems. These challenges helped me better understand how defensive security practices are informed by offensive techniques.
 
 I am especially interested in **enumeration & exploitation**, **web application exploitation**, and **cryptography**, and I enjoy using tools to analyze, decode, and uncover hidden information.
 
